@@ -1,1 +1,4 @@
-Welcome to the FluidNC wiki!
+Моя версия FlidNC поддержка
+- Энкодеров
+- управление Remote Control 
+- расширение G кода до управление машиной
